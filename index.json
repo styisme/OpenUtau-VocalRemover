@@ -1,0 +1,25 @@
+[
+  {
+    "id": "vocal-remover",
+    "names": {
+      "en": "Vocal Remover",
+      "zh": "人声分离"
+    },
+    "category": "separator",
+    "developers": ["styisme"],
+    "homepage_url": "https://github.com/styisme/OpenUtau-VocalRemover",
+    "download_page_url": "https://github.com/styisme/OpenUtau-VocalRemover/releases",
+    "tags": ["oudep"],
+    "versions": [
+      {
+        "version": "1.0.0",
+        "mirrors": [
+          {
+            "url": "https://github.com/styisme/OpenUtau-VocalRemover/releases/download/v1.0.0/vocal-remover-1.0.0.oudep",
+            "hash": "sha256:7a39a3b7e89b31698b97ef412b0749b92b294a8c08229f809ef15a4da6879354"
+          }
+        ]
+      }
+    ]
+  }
+]

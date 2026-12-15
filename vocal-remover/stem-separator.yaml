@@ -1,0 +1,20 @@
+# Entry point of the package. OpenUtau runs `command` with these arguments, replacing
+# the placeholders, and reads the vocals-only result back from {outdir}.
+#
+# The tool is UVR MDX-Net run through audio-separator, which needs Python 3.9+ and the
+# packages in requirements.txt installed once (see README.md).
+name: Vocal Remover (MDX-Net)
+command: python3
+command_windows: python
+args:
+  - scripts/separate.py
+  - "{input}"
+  - --stems
+  - vocals
+  - --format
+  - wav
+  - --out
+  - "{outdir}"
+# Separating a full song is slower than real time on a laptop CPU; keep this generous.
+timeout_seconds: 3600
+output_glob: "*_vocals.wav"

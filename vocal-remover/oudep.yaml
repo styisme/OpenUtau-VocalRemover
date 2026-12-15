@@ -1,0 +1,6 @@
+id: vocal-remover
+version: 1.0.0
+description: Removes the accompaniment before audio to notes, so only the vocals are transcribed.
+entrypoints:
+  - loader: StemSeparator
+    path: stem-separator.yaml

@@ -1,0 +1,6 @@
+# 人声/伴奏分离技能依赖（首次运行前装一次）
+# 用法：python3 -m pip install -r requirements.txt
+# 或者直接跑脚本让它自己装：python3 scripts/separate.py --install-deps
+audio-separator[cpu]>=0.30
+audioread>=3.0
+soundfile>=0.12
