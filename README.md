@@ -11,10 +11,11 @@ The separator is [UVR](https://github.com/Anjok07/ultimatevocalremovergui) MDX-N
 
 ## Install
 
-1. Install the plugin from OpenUtau's **Package Manager** (it is listed as
-   *Vocal Remover*), or download `vocal-remover-1.0.0.oudep` from
+1. Download `vocal-remover-1.0.0.oudep` from
    [Releases](https://github.com/styisme/OpenUtau-VocalRemover/releases) and use
-   *Install From File*.
+   *Install From File* in OpenUtau's Package Manager. Once the package is listed in
+   [svs-index](https://github.com/openutau/svs-index) it will show up in the package
+   list directly, with no download step.
 2. Install its Python dependencies once, from the installed package folder:
 
    ```bash
@@ -60,8 +61,12 @@ free memory.
 ./build.sh          # zips vocal-remover/ into dist/vocal-remover.oudep and prints its sha256
 ```
 
-`index.json` is the entry OpenUtau reads to list this plugin; its `url` and `hash`
-must be updated when a new release is published.
+`index.json` is the registry entry for this package, in the shape `svs-index` uses:
+submitting it there is what makes the plugin discoverable from inside OpenUtau. Its
+`url` and `hash` must be updated when a new release is published.
+
+The plugin needs an OpenUtau build that knows the `StemSeparator` package entry point
+([openutau/OpenUtau#2671](https://github.com/openutau/OpenUtau/pull/2671)).
 
 ## Licence
 
